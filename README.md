@@ -37,6 +37,12 @@ Engenheiro de Computação com formação em Ciência de Dados, IA e Machine Lea
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
+## Certificados
+
+- **freeCodeCamp**: Python Programming (300h), Database Management (300h), Data Analysis with Python (300h), Machine Learning with Python (300h)
+- **Cisco Networking**: CCNA (70h), CCNA2 (70h)
+- **Harvard CS50**: Introduction to Computer Science (240h)
+
 ## Destaques e Projetos
 
 - **TCC / ETo com LSTM:** modelagem de séries temporais para evapotranspiração de referência em Bom Jesus do Itabapoana-RJ; artigo submetido à *Revista Vértices* (Qualis A2). Repositório: `gstvteixeira/lstm-eto-tcc` (confira a grafia exata do repo).
