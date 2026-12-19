@@ -43,4 +43,4 @@ Engenheiro de Computação com formação em Ciência de Dados, IA e Machine Lea
 - **FAPERJ (2025–2026):** redes neurais (MLP) em Python para estimativa de curvas de torra de café a partir de dados do Artisan.
 - **CNPq (2022–2023):** framework de simulação de gamificação de ecocondução em C++ (OMNeT++, Veins e Simu5G).
 - **E-Recycling Donation Drive (NOVA / EUA):** logística de coleta, triagem e recondicionamento de hardware na região de Washington D.C.
-- **Analista de Dados (2023-2024) pela ONG Computer Core, Alexandria, EUA.
+- **Analista de Dados (2023-2024)** pela ONG Computer Core, Alexandria, EUA.
