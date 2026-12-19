@@ -2,8 +2,8 @@
 
 # Olá, eu sou o Gustavo Teixeira Lima 👋
 
-**Engenheiro de Computação · Ciência de Dados & ML · MLOps**  
-Bacharel em Engenharia de Computação (IFF) · C.S.C. em AI & Data Analytics (NOVA)
+**Engenheiro de Computação · Ciência de Dados & ML · MLOps · Pesquisador**  
+Bacharel em Engenharia de Computação (IFF) · C.S.C. em AI & Data Analytics (NOVA, EUA) · Técnico em Informática (IFF)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-teixeira-lima-0049b8290)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lima.gustavotr@gmail.com)
@@ -13,10 +13,10 @@ Bacharel em Engenharia de Computação (IFF) · C.S.C. em AI & Data Analytics (N
 
 ## Sobre mim
 
-Engenheiro de Computação com formação em Ciência de Dados, IA e Machine Learning (IFF e Northern Virginia Community College — CCI Program / U.S. Department of State). Experiência em pesquisa aplicada com redes neurais (LSTM/RNN e MLP), séries temporais, análise de dados e infraestrutura/editorial acadêmico, expandindo para MLOps e engenharia de dados.
+Engenheiro de Computação com formação em Ciência de Dados, IA e Machine Learning (IFF e Northern Virginia Community College — CCI Program / U.S. Department of State). Experiência em pesquisa aplicada com redes neurais (LSTM/RNN e MLP), séries temporais, análise de dados e infraestrutura/editorial acadêmico, expandindo para MLOps e engenharia de dados. Também sou organizador e editor acadêmico, trabalhando no momento com a publicação dos volumes de "Convergências do Conhecimento", que já tiveram 2 volumes publicados.
 
 - 📍 Bom Jesus do Norte, ES / Bom Jesus do Itabapoana, RJ — Brasil.
-- 🎓 Bacharel em Engenharia de Computação (IFF) e C.S.C. em AI & Data Analytics (NOVA Alexandria).
+- 🎓 Bacharel em Engenharia de Computação (IFF) e C.S.C. em AI & Data Analytics (NOVA Alexandria, EUA).
 - 🔬 Bolsista/pesquisador (CNPq e FAPERJ) com capítulos de livros e artigos no SBGames.
 - 🌐 Inglês fluente (C2); foco em Data Science, ML, MLOps e concursos técnicos.
 
@@ -42,4 +42,5 @@ Engenheiro de Computação com formação em Ciência de Dados, IA e Machine Lea
 - **TCC / ETo com LSTM:** modelagem de séries temporais para evapotranspiração de referência em Bom Jesus do Itabapoana-RJ; artigo submetido à *Revista Vértices* (Qualis A2). Repositório: `gstvteixeira/lstm-eto-tcc` (confira a grafia exata do repo).
 - **FAPERJ (2025–2026):** redes neurais (MLP) em Python para estimativa de curvas de torra de café a partir de dados do Artisan.
 - **CNPq (2022–2023):** framework de simulação de gamificação de ecocondução em C++ (OMNeT++, Veins e Simu5G).
-- **E-Recycling Donation Drive (NOVA / EUA):** logística de coleta, triagem e recondicionamento de hardware na região de Washington, D.C.
+- **E-Recycling Donation Drive (NOVA / EUA):** logística de coleta, triagem e recondicionamento de hardware na região de Washington D.C.
+- **Analista de Dados (2023-2024) pela ONG Computer Core, Alexandria, EUA.
